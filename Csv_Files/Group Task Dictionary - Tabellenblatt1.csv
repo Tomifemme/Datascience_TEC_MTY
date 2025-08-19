@@ -1,0 +1,88 @@
+Column Name,Data Type,Description,Units,Example Value,Observations
+FLAG,String,"Type or status of the record, possibly 'W' for Wholesale or Warehouse",None,W,Appears to be constant 'W' in all records; may not vary
+COUNTRY,String,Country code where the transaction occurred.,None,MX,All records show 'MX' (Mexico); likely fixed for this dataset
+SOLD_TO,Integer,Identifier for the customer or entity to whom the product was sold,None,2086386,Numeric customer codes; consistent across multiple entries
+TP,String,"Trade Partner or retailer name, such as LIVERPOOL, SEARS, or ELEKTRA",None,LIVERPOOL,Represents the company or chain handling the sale
+BRANCH,Integer,Branch or store identifier code,None,110386,Numeric codes unique to branches; some have leading zeros in appearance but treated as integers
+BRANCH_NAME,String,Name of the branch or store location,None,L CD JUAREZ,Descriptive names; may include abbreviations like 'L' for Liverpool
+SALES_CHANNEL,String,Sales channel through which the transaction was made (often empty),None,(empty),Frequently blank; may indicate default or in-store sales when empty
+SKU_ORIG_TP,String,Original SKU (Stock Keeping Unit) code from the trade partner,None,KSMPB7,Alphanumeric product identifiers; may differ from final SKU
+SKU,String,Final or standardized SKU code for the product,None,KSMPB7,Alphanumeric; often matches SKU_ORIG_TP but could vary
+DATE,Date,Date of the transaction or record,None,2023-12-25,In YYYY-MM-DD format; covers December 2023 until July 2025
+QTY,Integer,Quantity of items sold or transacted,Count,1,Can be positive (sales) or negative (returns); mostly small integers
+INV,Integer,Inventory level or adjustment,Count,0,Often 0; may represent ending inventory or changes
+QTYPISO,Integer,Quantity on floor = Cantidad en Piso ,Count,0,Often 0; could track in-store display stock
+INV_TRAN,Integer,Inventory transferred,Count,0,Often 0; likely tracks transfers between locations
+INV_FISCAL,Integer,Fiscal inventory count,Count,0,Often 0; may relate to tax or accounting inventory
+INV_CDS,Integer,Inventory in CDS ,Count,0,Often 0; could be distribution-related
+CSTINV,Float,Cost of inventory,MXN (Pesos),0.0,Monetary value; often 0 in samples
+SELLINV,Float,Selling price of inventory,MXN (Pesos),0.0,Monetary value; often 0
+GROSS_SALES,Float,Gross sales amount for the transaction,MXN (Pesos),645.88,Main revenue metric
+COST_UNITARIO,Float,Cost per Unit,MXN (Pesos),0,"confidentiality, just not populated, wrong source(sales table dont show costs only sales data)"
+Created_timestamp,Datetime,Time of the creation,None,4/19/2023  1:20:56 PM,
+Updated_timestamp,Datetime,Time of an update,None,"4/19/2023  1:20:56 PM",
+,,,,,
+ID,String,Unique row identifier,None,28898205,
+Country,String,ISO country code,None,MX,
+Country_Name_EN,String,Country name in English,None,Mexico,
+Country_Name_SP,String,Country name in Spanish,None,MÃ©xico,
+Date_week,Integer,ISO week number,None,24,
+Date,Datetime,Transaction or reporting date,None,4/23/2024,
+ptype_name,String,Product type name,None,Microwave,
+channel_name,String,Distribution channel,None,MERCADOLIBRE,
+top_seller,String ,Indicates if item is top seller,None,,
+price_list,Float,List price,None,12786.4697265625,
+price_final,Float,Final transactional price,None,10228.98046875,
+Manuf_name,String,Manufacturer,None,KITCHENAID,
+prod_name,String,Product model name,None,KVWB606DSS,
+segment,String,Product segment/category,None,ISLAND,
+Sold_to_TMK,Sring,Customer/distributor name,None,MUEBLES AMERICA,
+MPG,,,None,,
+MPG_Description,String,Main Product Group description,None,Microondas,
+Brnd,String,Brand code,None,WHR,
+Brnd_Text,String,Brand description,None,Whirlpool,
+Type_M1,String,Product type classification,None,05. T5-T12,
+Global_Pro,String,Global product category code,None,"1,02E+22",
+TMK_Description,String,Trade marketing description,None,160. MICROWAVES 0.7 - 1.1 CU.FT,
+Distribution_Description,String,Distribution type,None,none,
+Industry_Description,String,Industry category,None,Home Appliances,
+Tier,String,Market tier classification,None,Premium,
+Standard_Cost,Float,Standard cost of product,Local currency,300.00,
+Crcy,String,Currency code,ISO 4217,USD,
+SPTC,String,Sales performance tracking code,None,SPTC12,
+SPTC_Description,String,Sales performance description,None,High Performer,
+Global_PH,String,Global product hierarchy code,None,PH100,
+Sem_Mayor,Integer,Week number (major period),Week,35,
+Sem_Menor,Integer,Sub-week period or minor week index,None,2,
+DMM_Adjustment,Float,Demand/marketing adjustment factor,%,0.95,
+TMK_Description_2,String,Alternative TMK description,None,Distributor,
+Desc_SalesPerformance_Segment,String,Segment-level performance description,None,Strong Growth,
+Level1,String,Internal hierarchy level #1,None,Region / Division / Category / Subcategory,
+Level2,String,Internal hierarchy level #2,None,,
+Level3,String,Internal hierarchy level #3,None,,
+Level4,String,Internal hierarchy level #4,None,,
+Customer,String,Customer code,None,CUST1001,
+Name_1,String,Customer name,None,Walmart,
+Channel,String,Sales channel,None,Modern Trade,
+Director,String,Sales director name,None,John Smith,
+Regional_Manager,String,Regional manager name,None,Maria Lopez,
+Manager,String,Manager name,None,Carlos Perez,
+Sales_Person,String,Salesperson responsible,None,Ana Torres,
+Prcn_of_Reserv,Float,Percentage of reserved sales,%,12.5,
+Name_Cot,String,Quotation or contract name,None,Summer Promo 2025,
+Client_Type,String,Customer type,None,Distributor,
+PnL_Code,String,Profit & Loss code,None,PNL456,
+PnL_Code_Name,String,Profit & Loss code description,None,Appliances Division,
+SoldTo_Price_List,Float,Price list assigned to customer,MXN (Pesos),480.00,
+Single_Character_Flag,Boolean,Indicator flag (Y/N),None,Y,
+Executive_Name,String,Executive in charge,None,Laura Martinez,
+Sold_to_TMK_2,String,Second TMK identifier,None,TMK789,
+Desc_SalesPerformance,String,Sales performance description,None,Above Target,
+SoldTo_Level1,String,Hierarchical sold-to structure #1,None,Region → Zone → Area …,
+SoldTo_Level2,String,Hierarchical sold-to structure #2,None,"Total Core",
+SoldTo_Level3,String,Hierarchical sold-to structure #3,None,Total Core / Majors,
+SoldTo_Level4,String,Hierarchical sold-to structure #4,None,Self Service / Depart,
+SoldTo_Level5,String,Hierarchical sold-to structure #5,None,"Departament Stores",
+SoldTo_Level6,String,Hierarchical sold-to structure #6,None,No Horizontal,
+audit_price_url,String,Link for audit/verification,None,https://audit.whirlpool.com/123,
+file_path,String,Path to source file,None,/data/2025/prices.csv,
